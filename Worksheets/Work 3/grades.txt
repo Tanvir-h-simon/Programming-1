@@ -1,0 +1,74 @@
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900244.0 8.0 4.0 3.0 5.5 9.5 8.5 9.0 51.5 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900013.0 8.0 6.5 4.0 4.5 8.5 9.5 7.0 51.0 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900026.5 8.0 6.0 4.5 5.0 8.5 8.0 9.5 56.0 2.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900032.0 4.0 6.0 3.0 5.5 7.5 8.0 8.5 44.5 3.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900046.5 7.5 9.5 4.5 13.5 8.5 2.0 9.5 61.5 2.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900055.0 7.0 10.5 3.0 14.5 8.5 9.5 9.0 67.0 1.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900064.5 8.5 10.5 0.0 11.5 9.0 0.0 9.5 53.5 2.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900076.5 9.0 10.5 5.5 16.0 10.0 10.0 9.5 77.0 1.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900084.0 8.0 8.5 4.5 9.0 9.5 0.0 5.5 49.0 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900094.0 7.0 10.0 3.5 10.5 9.0 5.5 8.0 57.5 2.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900104.0 6.5 5.5 4.5 8.0 9.5 5.0 6.5 49.5 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900113.5 6.5 10.5 3.0 8.0 5.5 7.0 1.5 45.5 3.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900123.0 0.0 4.5 2.5 0.5 4.0 9.5 7.5 31.5 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900136.0 6.5 10.0 3.0 14.5 10.0 7.0 9.5 66.5 1.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900145.0 8.5 6.0 5.5 12.0 8.0 8.5 8.0 61.5 2.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900155.5 7.5 10.0 5.5 13.0 9.0 10.0 8.5 69.0 1.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900163.5 4.5 1.0 1.5 9.0 10.0 8.0 9.5 47.0 3.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900175.0 6.0 9.0 2.5 14.0 10.5 7.5 8.5 63.0 2.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900181.5 6.5 2.0 5.0 0.0 4.0 0.0 3.5 22.5 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900193.0 7.5 9.0 1.5 7.5 11.0 9.0 8.0 56.5 2.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900205.5 8.5 8.5 5.5 13.5 11.0 7.5 9.0 69.0 1.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900212.0 6.0 0.0 1.0 2.5 2.0 6.5 2.5 22.5 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900225.5 8.5 10.5 5.0 14.5 8.5 8.0 8.5 69.0 1.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900234.0 6.0 3.0 3.5 7.5 8.0 8.5 7.0 47.5 3.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900244.0 8.0 4.0 3.0 5.5 9.5 8.5 9.0 51.5 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900256.5 8.5 10.5 5.5 16.0 10.5 10.0 9.5 77.0 1.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900264.5 7.0 9.0 5.0 8.0 11.0 7.0 9.0 60.5 2.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900274.0 6.5 1.5 2.5 2.5 5.0 5.5 4.5 32.0 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900284.0 2.5 5.0 4.0 2.0 0.0 0.0 5.5 23.0 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900291.0 1.0 0.0 3.5 6.5 8.0 0.0 1.5 21.5 5.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900304.0 6.0 4.0 0.0 7.0 8.5 8.0 0.0 37.5 4.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900316.5 8.0 10.5 3.0 7.0 8.5 6.5 8.0 58.0 2.3
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900325.5 8.0 7.0 0.0 6.5 8.0 8.0 9.5 52.5 2.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900333.0 8.0 8.0 3.0 11.0 10.5 2.0 8.0 53.5 2.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900342.5 8.0 2.5 3.5 11.0 7.5 7.0 9.0 51.0 3.0
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900354.0 7.0 9.5 2.0 7.5 9.0 7.5 7.0 53.5 2.7
+Number A1 A2 A3 A4 A5 A6 A7 A8 Points Grade
+900365.0 8.0 8.0 4.5 4.5 6.0 7.0 8.0 51.0 3.0
