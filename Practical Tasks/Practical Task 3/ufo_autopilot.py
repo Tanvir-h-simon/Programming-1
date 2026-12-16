@@ -6,8 +6,8 @@ def distance(p1: tuple, p2: tuple) -> float:
 
 def angle_q1(p1: tuple,  p2: tuple) -> float:
     c = distance(p1, p2)  # Hypotenuse
-    a = (p2[0] - p1[0])
-    b = (p2[1] - p1[1])
+    a = abs(p2[0] - p1[0])
+    b = abs(p2[1] - p1[1])
 
     if c == 0:
         return 0.0
