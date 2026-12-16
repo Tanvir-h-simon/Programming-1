@@ -1,0 +1,136 @@
+﻿import math
+import time
+
+def distance(x1: float, y1: float, x2: float, y2: float) -> float:
+    return math.sqrt((x2-x1)**2 + (y2-y1)**2)
+
+def angle_q1(x1: float, y1: float, x2: float, y2: float) -> float:
+    c = distance(x1, y1, x2, y2)  # Hypotenuse
+    a = x2 - x1
+    b = y2 - y1
+
+    if c == 0:
+        return 0.0
+
+    if b <= a:
+        t = b / c
+    else:
+        t = a / c
+
+    term = t
+    total = term
+    k = 0
+
+    while term <= -0.000001 or term >= 0.000001:
+        term = term * t * t * (2 * k + 1) * (2 * k + 1) / ((2 * k + 2) * (2 * k + 3))
+        total = total + term
+        k = k + 1
+
+    if b <= a:
+        angle_rad = total
+    else:
+        angle_rad = math.pi / 2 - total
+
+    return angle_rad * 180 / math.pi
+
+
+def angle(x1: float, y1: float, x2: float, y2: float) -> float:
+    if x2 >= x1:
+        if y2 >= y1:  # 1st quadrant
+            phi = angle_q1(x1, y1, x2, y2)
+        else:  # 4th quadrant
+            phi = 360 - angle_q1(x1, -y1, x2, -y2)
+    else:
+        if y2 >= y1:  # 2nd quadrant
+            phi = 180 - angle_q1(-x1, y1, -x2, y2)
+        else:  # 3rd quadrant
+            phi = 180 + angle_q1(-x1, -y1, -x2, -y2)
+
+    # Angle in the range 0 <= phi < 360
+    if phi == 360:
+        phi = 0.0 # 360 is the same direction as 0
+
+    return phi
+
+def flight_distance(x1: float, y1: float, x2: float, y2: float, z: float) -> float:
+    return z + distance(x1, y1, x2, y2) + z
+
+def format_flight_data(sim) -> str:
+    return f"{sim.get_ftime():4.1f} s: {sim.get_x():5.1f} {sim.get_y():5.1f} {sim.get_z():4.1f} "
+
+def fac(m: int=1, n: int=1) -> int:
+    if m < n:
+        return 1
+
+    # If m == n, prevents multiplying it twice
+    if m == n:
+        return n
+
+    return n * fac(m - 1, n + 1) * m
+
+def fly_to(sim, x: float, y: float, z: float) -> None:
+    takeoff(sim, z)
+    cruise(sim, x, y)
+    landing(sim)
+
+def takeoff(sim, z: float) -> None:
+    # The ufo flies vertically upwards at 10 km/h.
+    print(format_flight_data(sim) + "takeoff with 10 km/h to alt " + str(z) + " m...")
+    sim.set_i(90)
+    sim.request_delta_v(10)
+
+    # Before reaching the target altitude, the ufo brakes to 1 km/h.
+    while sim.get_z() < z - 2:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...slow down to 1 km/h... ")
+    sim.request_delta_v(-9)
+    
+    # When the ufo is close, it stops and aligns itself horizontally.
+    while sim.get_z() < z - 0.05:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...stop and turn horizontal")
+    sim.request_delta_v(-1)
+    sim.set_i(0)
+
+def cruise(sim, x: float, y: float) -> None:
+    # The ufo started in the current position.
+    fro_x = sim.get_x()
+    fro_y = sim.get_y()
+
+    # Continue toward the destination. The distance to be flown is dist.
+    # sim.set_d(int(angle(fro_x, fro_y, x, y)))
+    sim.set_d(round(angle(fro_x, fro_y, x, y)))
+    dist = sim.get_dist() + distance(fro_x, fro_y, x, y)
+    
+    # The ufo accelerates to 15 km/h.
+    print(format_flight_data(sim) + "go " + str(sim.get_d()) + " deg with 15 km/h...")
+    sim.request_delta_v(15)
+    
+    # When the distance to the destination is 4 m, the ufo brakes to 1 km/h.
+    while dist - sim.get_dist() > 4:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...slow down to 1 km/h... ")
+    sim.request_delta_v(-14)
+
+    # When the distance to the destination is 0.05 m, the ufo stops.
+    while dist - sim.get_dist() > 0.05:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...stop")
+    sim.request_delta_v(-1)
+
+def landing(sim) -> None:
+    # The ufo flies vertically downwards at 10 km/h.
+    print(format_flight_data(sim) + "landing with 10 km/h")
+    sim.set_i(-90)
+    sim.request_delta_v(10)
+    
+    # When the altitude reaches 3 m, the ufo brakes to 1 km/h.
+    while sim.get_z() > 3:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...slow down to 1 km/h...")
+    sim.request_delta_v(-9)
+    
+    # The ufo has landed when the altitude is less than or equal to 0.
+    while sim.get_z() > 0:
+        time.sleep(0.05)
+    print(format_flight_data(sim) + "...happily landed")
